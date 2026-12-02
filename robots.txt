@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vinodthale.github.io/academic-site-preview-20261202/sitemap.xml
