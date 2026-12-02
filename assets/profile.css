@@ -164,6 +164,9 @@ dialog::backdrop {background:rgba(14,21,31,.42)}
 .search-results {list-style:none;margin:16px 0 0;padding:0}
 .search-results li {padding:7px 0;border-bottom:1px solid var(--rule)}
 .search-results small {display:block;color:var(--sub);margin-top:3px}
+@media (max-width:1024px), (max-width:1366px) and (hover:none) and (pointer:coarse) {
+ .video-gallery {grid-template-columns:minmax(0,1fr)}
+}
 @media (min-width:751px) and (max-width:900px) {
  .cover {--edge:4vw}
  .cover .nav-side {gap:10px}
