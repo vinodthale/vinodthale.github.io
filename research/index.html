@@ -34,48 +34,198 @@
   }
   </script>
 <meta name="description" content="Fish hydrodynamics, drop impact and adaptive simulations."><title>Research · Vinod Ashok Thale</title>
-<script>try{if(localStorage.getItem('vinod-site-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><link rel="stylesheet" href="../assets/profile.css"><script defer src="../assets/page-index.js"></script><script defer src="../assets/profile.js"></script></head>
+<script>try{if(localStorage.getItem('vinod-site-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><link rel="stylesheet" href="../assets/profile.css"><script defer src="../assets/page-index.js"></script><script defer src="../assets/profile.js"></script><script defer src="../assets/impact-study.js"></script></head>
 <body class="research" id="top" data-prefix="../"><a class="skip" href="#content">Skip to content</a>
 <header class="sitebar"><div class="wrap bar-inner"><a class="identity" href="../index.html" aria-label="Vinod Ashok Thale · 乐辉, homepage"><span class="identity-text">Vinod Ashok Thale</span><span class="identity-han" lang="zh-Hans">乐辉</span></a>
 <div class="nav-side"><button type="button" class="menu-label" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" class="nav-links" aria-label="Main"><a href="../about/index.html">About</a><a href="../research/index.html" aria-current="page">Research</a><a href="../publications/index.html">Publications</a><a href="../software/index.html">Software</a><a href="../cv/index.html">CV</a></nav><div class="bar-actions">
 <button type="button" class="icon-key" id="search-open" aria-label="Search this website" title="Search this website"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5.5 5.5"/></svg></button>
 <button type="button" class="icon-key" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4Z" fill="currentColor" stroke="none"/></svg></button></div></div></div></header>
-<main class="wrap sheet" id="content"><aside class="rail" aria-label="Researcher profile"><img class="portrait" src="../images/vinod-portrait.png" alt="Portrait of Vinod Ashok Thale" width="202" height="202"><div><p class="role">Postdoctoral Researcher</p><p class="affiliation">Zhejiang University</p></div><nav class="profile-links" aria-label="Academic profiles"><a href="https://scholar.google.com/citations?user=oZer2BkAAAAJ">Google Scholar<span aria-hidden="true">↗</span></a><a href="https://github.com/vinodthale">GitHub<span aria-hidden="true">↗</span></a><a href="https://orcid.org/0000-0003-3414-4427">ORCID<span aria-hidden="true">↗</span></a><a href="https://www.researchgate.net/profile/Vinod-lehui-Thale">ResearchGate<span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/vinodthale/">LinkedIn<span aria-hidden="true">↗</span></a></nav></aside><div class="paper-column"><h1>Research</h1>
+<main class="wrap sheet" id="content"><aside class="rail" aria-label="Researcher profile"><img class="portrait" src="../images/portrait.webp" alt="Portrait of Vinod Ashok Thale" width="202" height="202"><div><p class="role">Postdoctoral Researcher</p><p class="affiliation">Zhejiang University</p></div><nav class="profile-links" aria-label="Academic profiles"><a href="https://scholar.google.com/citations?user=oZer2BkAAAAJ" target="_blank" rel="noopener noreferrer" aria-description="Opens in a new tab" title="Opens in a new tab"><span class="profile-icon scholar" aria-hidden="true">&#xe63b;</span>Google Scholar<span aria-hidden="true">↗</span></a><a href="https://github.com/vinodthale" target="_blank" rel="noopener noreferrer" aria-description="Opens in a new tab" title="Opens in a new tab"><span class="profile-icon github" aria-hidden="true">&#xf09b;</span>GitHub<span aria-hidden="true">↗</span></a><a href="https://orcid.org/0000-0003-3414-4427" target="_blank" rel="noopener noreferrer" aria-description="Opens in a new tab" title="Opens in a new tab"><span class="profile-icon orcid" aria-hidden="true">&#xf8d2;</span>ORCID<span aria-hidden="true">↗</span></a><a href="https://www.researchgate.net/profile/Vinod-lehui-Thale" target="_blank" rel="noopener noreferrer" aria-description="Opens in a new tab" title="Opens in a new tab"><span class="profile-icon researchgate" aria-hidden="true">&#xf4f8;</span>ResearchGate<span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/vinodthale/" target="_blank" rel="noopener noreferrer" aria-description="Opens in a new tab" title="Opens in a new tab"><span class="profile-icon linkedin" aria-hidden="true">&#xf08c;</span>LinkedIn<span aria-hidden="true">↗</span></a></nav></aside><div class="paper-column"><h1>Research</h1>
 
-<p>My work combines numerical methods and scientific computing to study fluid interfaces, drop impact and fish hydrodynamics.</p>
-
-<nav class="section-links" aria-label="Research topics"><a href="#fish-swimming">Fish swimming</a><a href="#drop-impact">Drop impact</a><a href="#scientific-computing">Scientific computing</a><a href="#aquaculture">Aquaculture</a></nav>
-
+<p>I use <a href="#drop-impact">Basilisk</a> to study drop impact, jet formation and the forces exerted on solid targets. With <a href="#fish-swimming">IBAMR</a>, I study swimming fish, their wakes and the transport of odor in water.</p>
+<nav class="section-links" aria-label="Research topics"><a href="#fish-swimming">Fish swimming</a><a href="#odor-transport">Odor transport</a><a href="#drop-impact">Drop impact</a><a href="#scientific-computing">Scientific computing</a><a href="#aquaculture">Aquaculture</a></nav>
 <section id="fish-swimming" aria-labelledby="fish-title">
-        <h2 id="fish-title">Fish swimming &amp; hydrodynamics</h2>
-        <p id="fish">I use immersed-boundary simulations to study the interaction between fish motion and the surrounding fluid. My applications use IBAMR and ConstraintIB with adaptive grids.</p>
-        <p id="simulation-gallery">These visualizations come from separate 3D and 2D simulations.</p>
-        <div class="video-grid video-gallery">
-          <figure id="fish-schooling" class="media-figure"><video controls playsinline preload="none" poster="../assets/research-media/fish-3d-poster.png" aria-label="Three-dimensional visualization of simulated fish motion"><source src="../assets/research-media/fish-3d-body.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><strong>Fish motion in 3D.</strong> A rendering reconstructed from IBAMR markers, showing the swimming body; no odor field is shown.</figcaption></figure>
-          <figure id="four-fish-circle" class="media-figure"><video controls playsinline preload="none" poster="../assets/research-media/four-fish-vorticity-2d-poster.png" aria-label="Two-dimensional vorticity around four fish"><source src="../assets/research-media/four-fish-vorticity-2d-optimized.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><strong>Four fish and their flow.</strong> A 2D IBAMR view of vorticity around four fish in an odor-enabled case; the odor field is not shown.</figcaption></figure>
-          <figure id="fish-wake-3d" class="media-figure"><video controls playsinline preload="none" poster="../assets/research-media/fish-flow-3d-poster.png" aria-label="Three-dimensional visualization of fish flow structures"><source src="../assets/research-media/fish-flow-3d-optimized.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><strong>Fish-flow structures in 3D.</strong> Q-criterion isosurfaces from an IBAMR simulation, colored by a vorticity component.</figcaption></figure>
-        </div>
-        <p class="action-links"><a href="https://github.com/vinodthale/MyExten_IBAMR">Explore the IBAMR research code →</a></p>
-      </section>
+  <h2 id="fish-title">Fish hydrodynamics and schooling</h2>
+  <p id="fish">How does a fish’s wake reach its neighbors? I use the immersed-boundary method in IBAMR and ConstraintIB to follow the flow generated by moving bodies on an adaptive grid.</p>
+  <div id="simulation-gallery" class="impact-study" aria-labelledby="fish-title">
+  <div class="study-controls" hidden>
+    <div class="study-views" role="group" aria-label="Fish and odor simulations">
+      <button type="button" aria-pressed="true" aria-controls="four-fish-odor">Four fish</button>
+      <button type="button" aria-pressed="false" aria-controls="odor-transport">Odor plume</button>
+      <button type="button" aria-pressed="false" aria-controls="four-fish-circle">Vorticity</button>
+      <button type="button" aria-pressed="false" aria-controls="fish-wake-3d">3D wake</button>
+      <button type="button" aria-pressed="false" aria-controls="fish-schooling">3D motion</button>
+    </div>
+  </div>
+  <div class="study-transport" role="group" aria-label="Video controls" hidden>
+            <button type="button" class="study-play">Play</button>
+            <input type="range" min="0" value="0" step="0.01" aria-label="Video position">
+            <output aria-live="off">0:00</output>
+            <select class="study-speed" aria-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+            <button type="button" class="study-expand">Enlarge</button>
+          </div>
+  <figure id="four-fish-odor">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="1900" height="822" data-poster="../assets/research-media/four-fish-odor-poster.webp" aria-label="Odor concentration and vorticity around four swimming fish" aria-describedby="four-fish-odor-caption">
+        <source src="../assets/research-media/four-fish-odor.mp4" type="video/mp4">
+        <a href="../assets/research-media/four-fish-odor.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="four-fish-odor-caption"><strong>Odor and vorticity around four fish.</strong> Each of the four free-swimming fish models releases a passive tracer. The left panel shows dimensionless odor concentration on a linear scale. The right panel shows out-of-plane vorticity. <a href="../publications/index.html#u4">Related manuscript (U4)</a></figcaption>
+  </figure>
+  <figure id="odor-transport">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="1536" height="664" data-poster="../assets/research-media/odor-wake-poster.webp" aria-label="Odor plume and vorticity around three undulating foils" aria-describedby="odor-transport-caption">
+        <source src="../assets/research-media/odor-wake.mp4" type="video/mp4">
+        <a href="../assets/research-media/odor-wake.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="odor-transport-caption"><strong>Odor transport around three tethered foils.</strong> The upper foil releases a passive tracer. The foils undulate in place. The left panel shows dimensionless concentration on a symmetric log scale. The right panel shows out-of-plane vorticity. The concentration scale differs from the four-fish case.</figcaption>
+  </figure>
+  <figure id="four-fish-circle">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="2446" height="2138" data-poster="../assets/research-media/four-fish-vorticity-2d-poster.webp" aria-label="Two-dimensional vorticity around four fish" aria-describedby="four-fish-circle-caption">
+        <source src="../assets/research-media/four-fish-vorticity-2d-optimized.mp4" type="video/mp4">
+        <a href="../assets/research-media/four-fish-vorticity-2d-optimized.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="four-fish-circle-caption"><strong>Wakes behind four model fish.</strong> Red and blue mark opposite signs of vorticity. Follow the alternating vortices behind each tail as the fish swim.</figcaption>
+  </figure>
+  <figure id="fish-wake-3d">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="1800" height="1600" data-poster="../assets/research-media/fish-flow-3d-poster.webp" aria-label="Q-criterion isosurfaces in a simulated three-dimensional fish wake" aria-describedby="fish-wake-3d-caption">
+        <source src="../assets/research-media/fish-flow-3d-optimized.mp4" type="video/mp4">
+        <a href="../assets/research-media/fish-flow-3d-optimized.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="fish-wake-3d-caption"><strong>Vortices behind a swimmer.</strong> The surfaces show a constant value of the Q criterion. Their color represents the <i>y</i>-component of vorticity.</figcaption>
+  </figure>
+  <figure id="fish-schooling">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="1800" height="1600" data-poster="../assets/research-media/fish-3d-poster.webp" aria-label="Fish motion reconstructed from IBAMR markers" aria-describedby="fish-schooling-caption">
+        <source src="../assets/research-media/fish-3d-body.mp4" type="video/mp4">
+        <a href="../assets/research-media/fish-3d-body.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="fish-schooling-caption"><strong>Swimming motion.</strong> I reconstructed the body from the positions of the immersed-boundary markers in a three-dimensional IBAMR simulation.</figcaption>
+  </figure>
+  <p class="action-links"><a href="https://github.com/vinodthale/MyExten_IBAMR">IBAMR code ↗</a><a href="../publications/index.html#u5">Schooling manuscript (U5) →</a></p>
+  </div>
+</section>
 
 <section id="drop-impact" aria-labelledby="drop-title">
         <h2 id="drop-title">Drop impact &amp; interfacial flows</h2>
-        <p id="drop">I investigate how drops and bubbles deform during impact, including interface evolution, jet formation and forces on a target. I use Basilisk and adaptive grids to study these processes.</p>
-        <div class="video-grid video-gallery">
-          <figure id="spherical-impact" class="media-figure"><video controls playsinline preload="none" poster="../assets/research-media/drop-impact-poster.png" aria-label="Simulated drop impacting a spherical target"><source src="../assets/research-media/drop-impact.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><strong>Drop impact on a spherical target.</strong> A 3D rendering of an axisymmetric Basilisk simulation.</figcaption></figure>
-          <figure id="liquid-film-impact" class="media-figure"><video controls playsinline preload="none" poster="../assets/research-media/liquid-film-poster.png" aria-label="Simulated interface during impact on a liquid film"><source src="../assets/research-media/liquid-film.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><strong>Impact on a liquid film.</strong> A Basilisk visualization of the evolving liquid interface.</figcaption></figure>
-          <figure class="media-figure"><video controls playsinline preload="none" poster="../assets/research-media/interface-mesh-poster.png" aria-label="Simulation views of drop impact and an adaptive mesh"><source src="../assets/research-media/interface-mesh.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><strong>Drop impact and adaptive mesh.</strong> Side-by-side Basilisk views of the liquid interface and computational grid.</figcaption></figure>
-        </div>
-        <h3>Simulation images</h3>
-        <div class="video-grid"><figure class="media-figure"><img src="../assets/research-media/coalescence.png" loading="lazy" alt="Simulated compound-drop interface during coalescence"><figcaption>Compound-drop coalescence.</figcaption></figure><figure class="media-figure"><img src="../assets/research-media/liquid-film.png" loading="lazy" alt="Simulated liquid-film interface with a crown and jets"><figcaption>Interface evolution after impact on a liquid film.</figcaption></figure></div>
-        <h3>Related published work</h3><p>Thale, V. A., Abouelsoud, M., Chizari, H. &amp; Thoraval, M.-J. (2024). Impact force of an air-in-liquid compound drop. <em>Physics of Fluids</em>, 36, 022110. <a href="https://doi.org/10.1063/5.0183822">Read the paper ↗</a></p><p class="action-links"><a href="https://github.com/vinodthale/ImpactForce">Explore the drop-impact code →</a></p>
+        <p id="drop">I use the volume-of-fluid method in Basilisk to track the liquid interface. I compare drops with and without an internal air bubble to study how the bubble changes the force on a target and the jets that form after impact.</p>
+        <section class="impact-study" id="impact-force" aria-labelledby="impact-study-title">
+          <h3 id="impact-study-title">From impact to lift-off</h3>
+          <p>A 2 mm water drop strikes a 10 mm sphere at 1 m/s. Follow the force on the sphere as the drop spreads, retracts and lifts off.</p>
+          <div class="study-controls" hidden>
+            <div class="study-views" role="group" aria-label="Simulation view">
+              <button type="button" aria-pressed="true" aria-controls="force-view">Impact force</button>
+              <button type="button" aria-pressed="false" aria-controls="mesh-view">Adaptive mesh</button>
+            </div>
+            <div class="study-stages" role="group" aria-label="Jump to a stage of the impact">
+              <span>Jump to</span>
+              <button type="button" data-frame="26">Contact</button>
+              <button type="button" data-frame="103">Spreading</button>
+              <button type="button" data-frame="258">Retraction</button>
+              <button type="button" data-frame="426">Lift-off</button>
+            </div>
+          </div>
+          <div class="study-transport" role="group" aria-label="Video controls" hidden>
+            <button type="button" class="study-play">Play</button>
+            <input type="range" min="0" value="0" step="0.01" aria-label="Video position">
+            <output aria-live="off">0:00</output>
+            <select class="study-speed" aria-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+            <button type="button" class="study-expand">Enlarge</button>
+          </div>
+          <figure id="force-view">
+            <div class="study-screen">
+              <video controls playsinline preload="none" width="1920" height="1080" data-poster="../assets/research-media/sphere-force.webp" aria-label="Impact force and drop shape during rebound" aria-describedby="force-note">
+                <source src="../assets/research-media/sphere-force.mp4" type="video/mp4">
+                <a href="../assets/research-media/sphere-force.mp4">Open the force video</a>
+              </video>
+            </div>
+            <figcaption id="force-note">The red curve shows the normal force from my Basilisk simulation. The blue curve is from <a href="https://doi.org/10.1063/5.0358884">Ye et al. (2026), Fig. 4(b)</a>. The video pauses briefly at lift-off.</figcaption>
+          </figure>
+          <figure id="mesh-view">
+            <div class="study-screen">
+              <video controls playsinline preload="none" width="1398" height="1020" data-poster="../assets/research-media/sphere-mesh.webp" aria-label="Liquid interface and adaptive mesh during impact" aria-describedby="mesh-note">
+                <source src="../assets/research-media/sphere-mesh.mp4" type="video/mp4">
+                <a href="../assets/research-media/sphere-mesh.mp4">Open the mesh video</a>
+              </video>
+            </div>
+            <figcaption id="mesh-note">The left half shows water in red and air in blue. The right half shows how the mesh follows the yellow interface. The clock measures time from initialization in units of <i>D</i>/<i>U</i>₀.</figcaption>
+          </figure>
+          <p class="action-links"><a href="../publications/index.html#u2">Related manuscript (U2) →</a><a href="../software/index.html#spherical-target-code">Related Basilisk code →</a></p>
+        </section>
+        <section class="impact-study" id="drop-gallery" aria-labelledby="more-drops">
+  <h3 id="more-drops">Drops, bubbles and moving interfaces</h3>
+  <div class="study-controls" hidden>
+    <div class="study-views" role="group" aria-label="Drop simulations">
+      <button type="button" aria-pressed="true" aria-controls="compound-force">Compound drop</button>
+      <button type="button" aria-pressed="false" aria-controls="spherical-impact">Spherical target</button>
+      <button type="button" aria-pressed="false" aria-controls="liquid-film-impact">Liquid film</button>
+      <button type="button" aria-pressed="false" aria-controls="interface-mesh">Mesh refinement</button>
+    </div>
+  </div>
+  <div class="study-transport" role="group" aria-label="Video controls" hidden>
+            <button type="button" class="study-play">Play</button>
+            <input type="range" min="0" value="0" step="0.01" aria-label="Video position">
+            <output aria-live="off">0:00</output>
+            <select class="study-speed" aria-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+            <button type="button" class="study-expand">Enlarge</button>
+          </div>
+  <figure id="compound-force">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="1920" height="1000" data-poster="../assets/research-media/compound-force-poster.webp" aria-label="Compound drop striking a sphere with impact force" aria-describedby="compound-force-caption">
+        <source src="../assets/research-media/compound-force.mp4" type="video/mp4">
+        <a href="../assets/research-media/compound-force.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="compound-force-caption"><strong>Compound-drop impact.</strong> Compare the interface contours for ten cases with the corresponding impact forces on the sphere. <a href="../publications/index.html#u1">Manuscript (U1)</a> · <a href="https://github.com/vinodthale/impact-force-of-an-air-in-liquid-compound-drop-on-a-spherical-target">Basilisk code ↗</a></figcaption>
+  </figure>
+  <figure id="spherical-impact">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="2400" height="1800" data-poster="../assets/research-media/drop-impact-poster.webp" aria-label="A drop spreads over the top of a spherical target" aria-describedby="spherical-impact-caption">
+        <source src="../assets/research-media/drop-impact.mp4" type="video/mp4">
+        <a href="../assets/research-media/drop-impact.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="spherical-impact-caption"><strong>Drop impact on a sphere.</strong> This three-dimensional rendering shows the interface reconstructed from an axisymmetric Basilisk simulation.</figcaption>
+  </figure>
+  <figure id="liquid-film-impact">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="2400" height="1600" data-poster="../assets/research-media/liquid-film-poster.webp" aria-label="Interface evolution during impact on a liquid film" aria-describedby="liquid-film-impact-caption">
+        <source src="../assets/research-media/liquid-film.mp4" type="video/mp4">
+        <a href="../assets/research-media/liquid-film.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="liquid-film-impact-caption"><strong>Impact on a liquid film.</strong> The cross-section shows the liquid interface as the impact raises a crown around the drop.</figcaption>
+  </figure>
+  <figure id="interface-mesh">
+    <div class="study-screen">
+      <video controls playsinline preload="none" width="2796" height="1020" data-poster="../assets/research-media/interface-mesh-poster.webp" aria-label="Drop impact and adaptive mesh side by side" aria-describedby="interface-mesh-caption">
+        <source src="../assets/research-media/interface-mesh.mp4" type="video/mp4">
+        <a href="../assets/research-media/interface-mesh.mp4">Open video</a>
+      </video>
+    </div>
+    <figcaption id="interface-mesh-caption"><strong>Following the moving interface.</strong> Compare the shape of the liquid on the left with the adaptive Basilisk grid on the right.</figcaption>
+  </figure>
+</section>
+<h3>Coalescence</h3>
+<div class="video-grid">
+  <figure class="media-figure" id="coalescence"><a href="../assets/research-media/coalescence.png"><img src="../assets/research-media/coalescence.png" loading="lazy" alt="Simulated compound-drop interface during coalescence"></a><figcaption><strong>Compound drop and pool.</strong> The surface rises above the trapped bubble as the drop merges with the pool.</figcaption></figure>
+  <figure class="media-figure" id="sessile-drop"><a href="../assets/research-media/sessile.webp"><img src="../assets/research-media/sessile.webp" loading="lazy" alt="A falling drop joins a sessile drop on a solid surface"></a><figcaption><strong>Two drops merging.</strong> This simulation illustrates the geometry of our <a href="../publications/index.html#Abouelsoud2022Spreading">2022 study</a> at a different contact angle.</figcaption></figure>
+</div>
+<h3>Related published work</h3><p>Thale, V. A., Abouelsoud, M., Chizari, H. &amp; Thoraval, M.-J. (2024). Impact force of an air-in-liquid compound drop. <em>Physics of Fluids</em>, 36, 022110. <a href="https://doi.org/10.1063/5.0183822">Read the paper ↗</a></p><p class="action-links"><a href="https://github.com/vinodthale/ImpactForce">Explore the drop-impact code →</a></p>
       </section>
 
 <section id="scientific-computing" aria-labelledby="software-title"><h2 id="software-title">Open-source scientific computing</h2><p>I develop and apply CFD tools using Basilisk and IBAMR, including simulations of multiphase flow and fluid–structure interaction.</p><p class="action-links"><a href="../software/index.html">View software and repositories →</a></p></section>
 
-<section id="aquaculture" aria-labelledby="aquaculture-title"><h2 id="aquaculture-title">Aquaculture &amp; agricultural flows</h2><p>My work also considers flow and transport in recirculating aquaculture systems and other agricultural engineering applications.</p></section>
+<section id="aquaculture" aria-labelledby="aquaculture-title"><h2 id="aquaculture-title">Aquaculture &amp; agricultural flows</h2><p>I study how water circulates in aquaculture systems and how swimming fish redistribute a passive tracer. Compare the <a href="#four-fish-odor">four-fish simulation</a> with the <a href="#odor-transport">three tethered foils</a> to see how the flow carries odor. I also use Basilisk to study spray drops striking leaves.</p></section>
 
 <p class="action-links"><a href="../publications/index.html">View all published work →</a></p>
 </div></main>
 <footer class="foot"><div class="wrap foot-inner"><p><span class="footer-han" lang="zh-Hans">乐辉</span> Vinod Ashok Thale</p><a href="#top">Back to top ↑</a></div></footer>
-<dialog id="site-search" aria-labelledby="search-label"><div class="search-head"><label id="search-label" for="search-query">Search this site</label><button id="search-close" type="button">Close</button></div><input type="search" class="search-field" id="search-query" autocomplete="off" placeholder="Search papers, research or awards"><ul class="search-results" id="search-results" aria-live="polite"></ul></dialog></body></html>
+<dialog id="site-search" aria-labelledby="search-label"><div class="search-head"><label id="search-label" for="search-query">Search this site</label><button id="search-close" type="button">Close</button></div><input type="search" class="search-field" id="search-query" autocomplete="off" placeholder="Search simulations, papers or awards"><ul class="search-results" id="search-results" aria-live="polite"></ul></dialog></body></html>

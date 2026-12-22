@@ -70,18 +70,27 @@
     open.setAttribute('aria-controls', dialog.id);
     query.setAttribute('aria-controls', results.id);
     results.setAttribute('aria-live', 'polite');
-    const normalize = value => String(value || '').normalize('NFKC').toLocaleLowerCase().replace(/[-‐‑–—]/g, ' ');
+    const normalize = value => String(value || '').normalize('NFKC').toLowerCase()
+      .replace(/odour/g, 'odor').replace(/[\-‐‑–—/.,:()]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const pages = (window.profilePages || []).map(page => ({
+      ...page, heading: normalize(page.title),
+      content: normalize([page.title, page.description, page.terms].join(' '))
+    }));
 
     function render() {
-      const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+      const term = normalize(query.value);
+      const words = term.split(' ').filter(Boolean);
       const fragment = document.createDocumentFragment();
-      const pages = Array.isArray(window.profilePages) ? window.profilePages : [];
-      const prefix = (document.body.dataset.prefix || '').replace(/\/?$/, '/');
-      const base = prefix === '/' ? '' : prefix;
-      for (const page of pages) {
-        const terms = Array.isArray(page.terms) ? page.terms.join(' ') : page.terms;
-        const content = normalize([page.title, page.description, terms].join(' '));
-        if (!words.every(word => content.includes(word))) continue;
+      const base = document.body.dataset.prefix || '';
+      const matches = pages.filter(page => term
+        ? words.every(word => page.content.includes(word))
+        : !page.url.includes('#'));
+      const score = page =>
+        (page.heading === term ? 100 : page.heading.startsWith(term) ? 25 : page.heading.includes(term) ? 15 : 0)
+        + words.filter(word => page.heading.includes(word)).length * 4
+        + (page.url.includes('#') ? 2 : 0);
+      if (term) matches.sort((a,b) => score(b) - score(a));
+      for (const page of matches) {
         const item = document.createElement('li');
         const link = document.createElement('a');
         const path = String(page.url || '').replace(/^\/+/, '');
@@ -97,12 +106,15 @@
       }
       if (!fragment.childElementCount) {
         const message = document.createElement('li');
-        message.textContent = 'No matching pages.';
+        message.textContent = 'No matches. Try “odor”, “impact force” or “awards”.';
         fragment.append(message);
       }
       results.replaceChildren(fragment);
     }
 
+    results.addEventListener('click', event => {
+      if (event.target.closest('a')) dialog.close();
+    });
     query.addEventListener('input', render);
     open.addEventListener('click', () => {
       if (dialog.open) return;
@@ -112,7 +124,7 @@
       query.focus();
     });
     close.addEventListener('click', () => dialog.close());
-    dialog.addEventListener('close', () => open.focus());
+    dialog.addEventListener('close', () => open.focus({preventScroll:true}));
     dialog.addEventListener('click', event => {
       if (event.target !== dialog) return;
       const bounds = dialog.getBoundingClientRect();

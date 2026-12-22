@@ -19,7 +19,7 @@
   let request = 0;
 
   function shouldPlay() {
-    const wantsMotion = userChoice ?? !reduced.matches;
+    const wantsMotion = userChoice ?? (!reduced.matches && !navigator.connection?.saveData);
     return inView && !document.hidden && wantsMotion && !blocked && !completed;
   }
 
@@ -40,6 +40,7 @@
     for (const item of options) item.setAttribute('aria-pressed', String(item === option));
     const clip = option.dataset;
     source.src = clip.video;
+    userChoice = true;
     film.poster = clip.poster;
     caption.textContent = clip.caption;
     caption.href = clip.research;

@@ -5,8 +5,10 @@
     <description>Computational fluid dynamics research in multiphase flows, drop impact, and fluid-structure interaction.</description>
     <link>https://vinodthale.github.io/</link>
     <atom:link href="https://vinodthale.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 14 Nov 2026 18:01:02 +0800</lastBuildDate>
-    
-    
+    <item><title>Odor transport around three tethered foils</title><link>https://vinodthale.github.io/research/index.html#odor-transport</link><guid>https://vinodthale.github.io/research/index.html#odor-transport</guid></item>
+    <item><title>Drop impact on a sphere, from contact to lift-off</title><link>https://vinodthale.github.io/research/index.html#impact-force</link><guid>https://vinodthale.github.io/research/index.html#impact-force</guid></item>
+    <item><title>Fish hydrodynamics and schooling</title><link>https://vinodthale.github.io/research/index.html#fish-swimming</link><guid>https://vinodthale.github.io/research/index.html#fish-swimming</guid></item>
+    <item><title>Postdoctoral research at Zhejiang University</title><link>https://vinodthale.github.io/index.html#biography</link><guid>https://vinodthale.github.io/index.html#biography</guid></item>
+    <item><title>Impact force of an air-in-liquid compound drop</title><link>https://vinodthale.github.io/publications/index.html#Thale2024Impact</link><guid>https://vinodthale.github.io/publications/index.html#Thale2024Impact</guid></item>
   </channel>
 </rss>
