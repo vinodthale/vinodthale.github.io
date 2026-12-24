@@ -7,6 +7,7 @@
   const source = film.querySelector('source');
   const caption = document.getElementById('impact-caption');
   const method = document.getElementById('impact-method');
+  const cover = document.getElementById('cover');
 
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   const canObserve = 'IntersectionObserver' in window;
@@ -45,6 +46,8 @@
     caption.textContent = clip.caption;
     caption.href = clip.research;
     method.textContent = clip.method;
+    // The cover takes the background color of the selected simulation.
+    if (cover) cover.dataset.field = clip.field;
     film.load();
     updateButton();
     sync();
