@@ -392,5 +392,5 @@ html:has(body.research) {scroll-behavior:auto}
 @media print {
  .impact-layout {display:block}
  #impact-film,.impact-figure figcaption,.impact-choices,.plume-series,.hero-links {display:none!important}
- .cover {background:none}
+ .cover[data-field] {--ink:#000;--sub:#333;--seal:#8a2a14;background:none;border:0}
 }
